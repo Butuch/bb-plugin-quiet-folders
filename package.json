@@ -1,0 +1,59 @@
+{
+  "name": "bb-plugin-quiet-folders",
+  "version": "1.0.0",
+  "description": "Sort bb projects into colored, collapsible sidebar folders.",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "keywords": [
+    "bb-plugin",
+    "sidebar",
+    "folders",
+    "projects",
+    "groups"
+  ],
+  "engines": {
+    "bb": ">=0.52",
+    "bbPluginSdk": ">=0.6.255"
+  },
+  "bb": {
+    "name": "Quiet Folders",
+    "description": "Sort your projects into colored, collapsible sidebar folders. No network requests, no dependencies, under 500 lines to read.",
+    "branding": {
+      "icon": "Folder"
+    },
+    "server": "./server.ts",
+    "app": "./app.tsx",
+    "skills": []
+  },
+  "bbMarketplace": {
+    "category": "themes-and-appearance",
+    "secondaryCategories": [
+      "thread-management"
+    ],
+    "screenshots": [
+      "./screenshots/folders.png",
+      "./screenshots/settings.png",
+      "./screenshots/light.png"
+    ]
+  },
+  "scripts": {
+    "check": "tsc -p . && node scripts/check-safe.mjs && vitest run"
+  },
+  "devDependencies": {
+    "@get-bb/plugin-sdk": "0.6.255",
+    "@testing-library/react": "^16.0.0",
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "better-sqlite3": "^13.2.0",
+    "cron-parser": "^5.11.0",
+    "hono": "^4.13.28",
+    "jsdom": "^31.3.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "typescript": "^5.7.0",
+    "vitest": "^5.1.2",
+    "zod": "^4.6.7"
+  }
+}
